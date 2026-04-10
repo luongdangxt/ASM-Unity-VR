@@ -1,0 +1,29 @@
+{
+    "name": "com.danielluong.storysystem",
+    "version": "1.0.0",
+    "displayName": "DanielLuong Story System",
+    "description": "Hệ thống story/dialogue dựa trên JSON cho Unity. Hỗ trợ node editor, localization, media, command pipeline, save/load.",
+    "unity": "2021.3",
+    "author": {
+        "name": "DanielLuong"
+    },
+    "keywords": [
+        "story",
+        "dialogue",
+        "narrative",
+        "visual-novel",
+        "json"
+    ],
+    "dependencies": {
+        "com.unity.nuget.newtonsoft-json": "3.0.2",
+        "com.unity.textmeshpro": "3.0.6",
+        "com.unity.inputsystem": "1.4.4"
+    },
+    "samples": [
+        {
+            "displayName": "Sample Story",
+            "description": "Một story mẫu kèm file localization và script test.",
+            "path": "Samples~/SampleStory"
+        }
+    ]
+}

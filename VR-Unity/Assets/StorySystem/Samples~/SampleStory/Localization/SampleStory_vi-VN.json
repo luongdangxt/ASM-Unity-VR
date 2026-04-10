@@ -1,0 +1,13 @@
+{
+  "language_code": "vi-VN",
+  "entries": {
+    "sys_intro": "Hệ thống truyện đã được khởi động.",
+    "n_greeting": "Chào mừng bạn đến với Project Json Story!",
+    "n_question": "Bạn có thấy giao diện Editor Inspector dễ dùng không?",
+    "c_yes": "Có, nó rất tuyệt vời!",
+    "c_no": "Không, mình vẫn thấy có lỗi.",
+    "n_reply_yes": "Tuyệt quá! Cảm ơn bạn.",
+    "n_reply_no": "Ồ... hãy báo lại lỗi để mình sửa nhé.",
+    "sys_outro": "Kết thúc chương thử nghiệm."
+  }
+}

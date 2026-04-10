@@ -1,0 +1,27 @@
+{
+  "language_code": "vi-VN",
+  "entries": {
+    "ui_typing": "Đang gõ...",
+    "ui_ready_analyze": "Sẵn sàng phân tích...",
+    "ui_mode_direct": "Trực tiếp",
+    "ui_mode_webscam": "Web Scam",
+    "ui_mode_calls": "Cuộc gọi",
+    "ui_mode_select_scenario": "Chọn Kịch Bản",
+    "ui_analyzing_web": "Phân tích web scam",
+    "ui_warning": "<color=#FF4444>CẢNH BÁO:</color> ",
+    "ui_safe": "<color=#4ADE80>AN TOÀN:</color> ",
+    "ui_analyzing": "Đang phân tích...",
+    "ui_scenario_list_title": "<color=#00D4FF>-- DANH SÁCH KỊCH BẢN --</color>\n",
+    "ui_scenario_list_guide": "\n<size=70%><color=#AAAAAA>(Giữ 1 ngón: Cuộn | Nắm đấm: Chọn)</color></size>",
+    "ui_error_no_manager": "Lỗi: Không tìm thấy ScamScenarioManager!",
+    "ui_no_scenario": "Chưa có kịch bản",
+    "ui_mode_scam_sim": "Mô phỏng Scam",
+    "ui_running_scenario": "Đang chạy kịch bản:",
+    "Sự cố chuyển nhận tiền (Bank)": "Sự cố chuyển nhận tiền (Bank)",
+    "Mạo danh công an/cơ quan nước": "Mạo danh công an/cơ quan nước",
+    "Lừa đảo trúng thưởng giải lớn": "Lừa đảo trúng thưởng giải lớn",
+    "Tuyển dụng việc nhẹ lương cao": "Tuyển dụng việc nhẹ lương cao",
+    "Kiếm Việc Làm": "Kiếm Việc Làm",
+    "Kiếm Việc Làm": "Kiếm Việc Làm"
+  }
+}

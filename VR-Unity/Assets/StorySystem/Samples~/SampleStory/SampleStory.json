@@ -1,0 +1,168 @@
+{
+    "story_id": "SampleStory",
+    "start_node_id": "start",
+    "nodes": {
+        "start": {
+            "id": "start",
+            "type": "Start",
+            "character_id": null,
+            "text_key": null,
+            "event_name": null,
+            "event_params": [],
+            "next_node": "node_intro",
+            "choices": null,
+            "target_story_id": null,
+            "target_node_id": null,
+            "media": null,
+            "commands": null,
+            "editor_position_x": 100.0,
+            "editor_position_y": 200.0
+        },
+        "node_intro": {
+            "id": "node_intro",
+            "type": "Dialogue",
+            "character_id": "System",
+            "text_key": "sys_intro",
+            "event_name": null,
+            "event_params": [],
+            "next_node": "node_greet",
+            "choices": null,
+            "target_story_id": null,
+            "target_node_id": null,
+            "media": {
+                "voice_clip": "",
+                "bgm_key": "theme_song",
+                "voice_volume": 1.0,
+                "bgm_volume": 0.5,
+                "bgm_fade_in": 2.0
+            },
+            "commands": [
+                {
+                    "type": "ShowCG",
+                    "target": "bg_forest",
+                    "wait": false,
+                    "params": {}
+                }
+            ],
+            "editor_position_x": 400.0,
+            "editor_position_y": 200.0
+        },
+        "node_greet": {
+            "id": "node_greet",
+            "type": "Dialogue",
+            "character_id": "Narrator",
+            "text_key": "n_greeting",
+            "event_name": null,
+            "event_params": [],
+            "next_node": "node_q",
+            "choices": null,
+            "target_story_id": null,
+            "target_node_id": null,
+            "media": null,
+            "commands": null,
+            "editor_position_x": 700.0,
+            "editor_position_y": 200.0
+        },
+        "node_q": {
+            "id": "node_q",
+            "type": "Dialogue",
+            "character_id": "Narrator",
+            "text_key": "n_question",
+            "event_name": null,
+            "event_params": [],
+            "next_node": "node_branch",
+            "choices": null,
+            "target_story_id": null,
+            "target_node_id": null,
+            "media": null,
+            "commands": null,
+            "editor_position_x": 1000.0,
+            "editor_position_y": 200.0
+        },
+        "node_branch": {
+            "id": "node_branch",
+            "type": "Branch",
+            "character_id": null,
+            "text_key": null,
+            "event_name": null,
+            "event_params": [],
+            "next_node": null,
+            "choices": [
+                {
+                    "text_key": "c_yes",
+                    "next_node": "node_yes"
+                },
+                {
+                    "text_key": "c_no",
+                    "next_node": "node_no"
+                }
+            ],
+            "target_story_id": null,
+            "target_node_id": null,
+            "media": null,
+            "commands": null,
+            "editor_position_x": 1300.0,
+            "editor_position_y": 100.0
+        },
+        "node_yes": {
+            "id": "node_yes",
+            "type": "Dialogue",
+            "character_id": "Narrator",
+            "text_key": "n_reply_yes",
+            "event_name": null,
+            "event_params": [],
+            "next_node": "node_end",
+            "choices": null,
+            "target_story_id": null,
+            "target_node_id": null,
+            "media": {
+                "voice_clip": "cheer",
+                "bgm_key": "",
+                "voice_volume": 1.0,
+                "bgm_volume": 0.8,
+                "bgm_fade_in": 1.0
+            },
+            "commands": null,
+            "editor_position_x": 1700.0,
+            "editor_position_y": -50.0
+        },
+        "node_no": {
+            "id": "node_no",
+            "type": "Dialogue",
+            "character_id": "Narrator",
+            "text_key": "n_reply_no",
+            "event_name": null,
+            "event_params": [],
+            "next_node": "node_end",
+            "choices": null,
+            "target_story_id": null,
+            "target_node_id": null,
+            "media": {
+                "voice_clip": "sad_sigh",
+                "bgm_key": "",
+                "voice_volume": 1.0,
+                "bgm_volume": 0.8,
+                "bgm_fade_in": 1.0
+            },
+            "commands": null,
+            "editor_position_x": 1700.0,
+            "editor_position_y": 250.0
+        },
+        "node_end": {
+            "id": "node_end",
+            "type": "End",
+            "character_id": null,
+            "text_key": null,
+            "event_name": null,
+            "event_params": [],
+            "next_node": null,
+            "choices": null,
+            "target_story_id": null,
+            "target_node_id": null,
+            "media": null,
+            "commands": null,
+            "editor_position_x": 2100.0,
+            "editor_position_y": 100.0
+        }
+    }
+}

@@ -1,0 +1,216 @@
+{
+  "story_id": "TestScamDynamic",
+  "start_node_id": "start",
+  "nodes": {
+
+    "start": {
+      "id": "start",
+      "type": "Start",
+      "next_node": "chat_npc_hello",
+      "event_params": [],
+      "editor_position_x": 0.0,
+      "editor_position_y": 300.0
+    },
+
+    "chat_npc_hello": {
+      "id": "chat_npc_hello",
+      "type": "Dialogue",
+      "character_id": "Scammer",
+      "text_key": "npc_hello",
+      "next_node": "chat_player_reply",
+      "ui_tag": "phone",
+      "event_params": [],
+      "editor_position_x": 400.0,
+      "editor_position_y": 300.0
+    },
+
+    "chat_player_reply": {
+      "id": "chat_player_reply",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "player_reply_hello",
+      "next_node": "chat_npc_claim_job",
+      "ui_tag": "phone",
+      "event_params": [],
+      "editor_position_x": 600.0,
+      "editor_position_y": 300.0
+    },
+
+    "chat_npc_claim_job": {
+      "id": "chat_npc_claim_job",
+      "type": "Dialogue",
+      "character_id": "Scammer",
+      "text_key": "npc_claim_job",
+      "next_node": "chat_npc_urgent",
+      "ui_tag": "phone",
+      "event_params": [],
+      "editor_position_x": 800.0,
+      "editor_position_y": 300.0
+    },
+
+    "chat_npc_urgent": {
+      "id": "chat_npc_urgent",
+      "type": "Dialogue",
+      "character_id": "Scammer",
+      "text_key": "npc_urgent_verify",
+      "next_node": "branch_trust",
+      "ui_tag": "phone",
+      "event_params": [],
+      "media": {
+        "bgm_key": "bgm_tension_rising",
+        "bgm_volume": 0.4,
+        "bgm_fade_in": 1.5
+      },
+      "editor_position_x": 1000.0,
+      "editor_position_y": 300.0
+    },
+
+    "branch_trust": {
+      "id": "branch_trust",
+      "type": "Branch",
+      "event_params": [],
+      "choices": [
+        {
+          "text_key": "choice_trust",
+          "next_node": "path_trust_camera"
+        },
+        {
+          "text_key": "choice_doubt",
+          "next_node": "path_doubt_narrator"
+        }
+      ],
+      "editor_position_x": 1200.0,
+      "editor_position_y": 300.0
+    },
+
+    "path_doubt_narrator": {
+      "id": "path_doubt_narrator",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_smart_choice",
+      "next_node": "end_safe",
+      "ui_tag": "notification",
+      "event_params": [],
+      "editor_position_x": 1400.0,
+      "editor_position_y": 500.0
+    },
+
+    "end_safe": {
+      "id": "end_safe",
+      "type": "End",
+      "event_name": "ShowEndScreen",
+      "event_params": ["ending_safe"],
+      "editor_position_x": 1800.0,
+      "editor_position_y": 500.0
+    },
+
+    "path_trust_camera": {
+      "id": "path_trust_camera",
+      "type": "Event",
+      "event_name": "ShowCameraCCCD",
+      "event_params": [],
+      "next_node": "chat_after_camera",
+      "editor_position_x": 1400.0,
+      "editor_position_y": 150.0
+    },
+
+    "chat_after_camera": {
+      "id": "chat_after_camera",
+      "type": "Dialogue",
+      "character_id": "Scammer",
+      "text_key": "npc_after_camera",
+      "next_node": "event_show_browser",
+      "ui_tag": "phone",
+      "event_params": [],
+      "editor_position_x": 1600.0,
+      "editor_position_y": 150.0
+    },
+
+    "event_show_browser": {
+      "id": "event_show_browser",
+      "type": "Event",
+      "event_name": "ShowFakeBrowser",
+      "event_params": ["https://vneid-gov-vn.net/login", "Cổng Định Danh Quốc Gia", "true"],
+      "next_node": "chat_after_browser",
+      "editor_position_x": 1800.0,
+      "editor_position_y": 150.0
+    },
+
+    "chat_after_browser": {
+      "id": "chat_after_browser",
+      "type": "Dialogue",
+      "character_id": "Scammer",
+      "text_key": "npc_after_browser",
+      "next_node": "event_show_bank",
+      "ui_tag": "phone",
+      "event_params": [],
+      "editor_position_x": 2000.0,
+      "editor_position_y": 150.0
+    },
+
+    "event_show_bank": {
+      "id": "event_show_bank",
+      "type": "Event",
+      "event_name": "ShowBankTransfer",
+      "event_params": ["2000000", "QUY HO TRO PHAP LY", "19031234567890", "MB Bank", "Phi bao lanh tam giu tai san"],
+      "next_node": "chat_after_bank",
+      "editor_position_x": 2200.0,
+      "editor_position_y": 150.0
+    },
+
+    "chat_after_bank": {
+      "id": "chat_after_bank",
+      "type": "Dialogue",
+      "character_id": "Scammer",
+      "text_key": "npc_after_bank",
+      "next_node": "event_show_otp",
+      "ui_tag": "phone",
+      "event_params": [],
+      "editor_position_x": 2400.0,
+      "editor_position_y": 150.0
+    },
+
+    "event_show_otp": {
+      "id": "event_show_otp",
+      "type": "Event",
+      "event_name": "ShowOTP",
+      "event_params": ["4521"],
+      "next_node": "chat_otp_done",
+      "editor_position_x": 2600.0,
+      "editor_position_y": 150.0
+    },
+
+    "chat_otp_done": {
+      "id": "chat_otp_done",
+      "type": "Dialogue",
+      "character_id": "Scammer",
+      "text_key": "npc_thank_you",
+      "next_node": "narrator_warning",
+      "ui_tag": "phone",
+      "event_params": [],
+      "editor_position_x": 2800.0,
+      "editor_position_y": 150.0
+    },
+
+    "narrator_warning": {
+      "id": "narrator_warning",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_final_warning",
+      "next_node": "end_scammed",
+      "ui_tag": "notification",
+      "event_params": [],
+      "editor_position_x": 3000.0,
+      "editor_position_y": 150.0
+    },
+
+    "end_scammed": {
+      "id": "end_scammed",
+      "type": "End",
+      "event_name": "ShowEndScreen",
+      "event_params": ["ending_scammed"],
+      "editor_position_x": 3200.0,
+      "editor_position_y": 150.0
+    }
+  }
+}

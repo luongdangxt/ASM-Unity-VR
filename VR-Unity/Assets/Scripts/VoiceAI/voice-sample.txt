@@ -1,0 +1,20 @@
+5 Mẫu câu đăng ký giọng nói "Chuẩn" (10 giây/câu)
+Mẫu Đa Dạng Thanh Điệu (Dấu):
+"Tôi xác nhận đây là giọng nói của tôi để mở khóa hệ thống an ninh đặc biệt này."
+(Câu này chứa đủ các thanh: Ngang, Huyền, Sắc, Hỏi, Ngã, Nặng. Giúp AI hiểu cách bạn nhấn dấu).
+
+Mẫu Âm Mở & Nguyên Âm Rộng:
+"Hôm nay trời xanh mây trắng nắng vàng, chim hót líu lo trên cành cây cao thật đẹp."
+(Nhiều nguyên âm mở A, O, E giúp bắt được độ vang và âm sắc tự nhiên nhất của bạn).
+
+Mẫu Phụ Âm & Âm Gió (S, X, Tr, Ch):
+"Sóng sánh xinh xắn, trăng treo trên trời, gió thổi rì rào qua khóm trúc xanh xao."
+(Giúp AI phân biệt các chi tiết tần số cao, tránh nhầm lẫn với người có giọng na ná nhưng phát âm khác).
+
+Mẫu Tốc Độ & Nhịp Điệu:
+"Một hai ba bốn năm sáu bảy tám chín mười. Vui lòng ghi nhớ và xác thực danh tính của tôi ngay lập tức."
+(Số đếm là chuẩn mực nhất về cao độ và nhịp điệu cá nhân).
+
+Mẫu Cảm Xúc & Tự Nhiên:
+"Xin chào trợ lý ảo, hãy lắng nghe thật kỹ và lưu trữ mẫu giọng này vào bộ nhớ của bạn nhé."
+(Câu giao tiếp tự nhiên giúp bắt được "chất giọng đời thường").

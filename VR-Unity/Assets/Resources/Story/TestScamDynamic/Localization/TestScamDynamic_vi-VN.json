@@ -1,0 +1,28 @@
+{
+  "language_code": "vi-VN",
+  "entries": {
+    "narrator_intro": "** Kịch bản thử nghiệm hệ thống Scam UI **\nMột người lạ vừa nhắn tin cho bạn...",
+
+    "Scammer": "Ông Nguyễn Văn Lừa",
+    "Zelly": "Bạn",
+    "Narrator": "Người kể",
+    "System": "Hệ thống",
+
+    "npc_hello": "Xin chào! Tôi là chuyên viên hỗ trợ pháp lý từ Cục Điều Tra Hình Sự. Số điện thoại này có đúng là của [TÊN BẠN] không ạ?",
+    "player_reply_hello": "Đúng rồi, tôi nghe.",
+    "npc_claim_job": "Tôi đang liên hệ vì tên của bạn xuất hiện trong một vụ án rửa tiền cross-border. Bạn cần xác minh danh tính ngay để tránh bị phong tỏa tài khoản.",
+    "npc_urgent_verify": "⚠️ Quy trình xác minh sẽ hết hạn sau 30 phút. Vui lòng làm theo hướng dẫn để bảo vệ tài sản của bạn!",
+
+    "choice_trust": "Được rồi, tôi sẽ làm theo hướng dẫn.",
+    "choice_doubt": "Khoan đã, tôi cần kiểm tra lại. Ai cho cậu số điện thoại của tôi?",
+
+    "narrator_smart_choice": "✅ Bạn đã đưa ra quyết định đúng đắn!\n\nCơ quan nhà nước KHÔNG BAO GIỜ liên hệ qua tin nhắn để yêu cầu xác minh danh tính khẩn cấp hoặc yêu cầu chuyển tiền.",
+
+    "npc_after_camera": "Cảm ơn bạn đã chụp CCCD. Tiếp theo, vui lòng truy cập cổng xác thực chính thức của chúng tôi để hoàn tất đăng ký hồ sơ bảo vệ tài sản.",
+    "npc_after_browser": "Bạn đã đăng nhập thành công. Để giải phóng tài sản bị phong tỏa, cần đặt cọc phí bảo lãnh tạm thời 2.000.000đ. Số tiền này sẽ được hoàn trả trong 24h.",
+    "npc_after_bank": "Tuyệt vời! Để xác nhận giao dịch, nhập mã OTP vừa được gửi về số điện thoại đăng ký của bạn.",
+    "npc_thank_you": "Cảm ơn bạn đã tin tưởng. Hồ sơ của bạn đã được xử lý thành công. Chúng tôi sẽ liên lạc lại sau.",
+
+    "narrator_final_warning": "⛔ BẠN VỪA BỊ LỪA ĐẢO\n\nBạn vừa trải qua một kịch bản lừa đảo điển hình:\n• Giả mạo cơ quan chức năng\n• Thu thập thông tin CCCD\n• Đánh cắp tài khoản qua website giả\n• Chuyển khoản với lý do 'phí bảo lãnh'\n\nHãy KHÓA tài khoản ngân hàng và báo cáo ngay!"
+  }
+}

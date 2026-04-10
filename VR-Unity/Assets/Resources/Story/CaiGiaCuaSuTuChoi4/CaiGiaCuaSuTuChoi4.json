@@ -1,0 +1,1341 @@
+{
+  "story_id": "CaiGiaCuaSuTuChoi4",
+  "start_node_id": "start",
+  "scene_config": {
+    "scenes": [
+      {
+        "scene_id": "scene1_phone",
+        "gameobject_name": "Scene1_Phone",
+        "start_node": "scene1_setup"
+      },
+      {
+        "scene_id": "scene2_interview_room",
+        "gameobject_name": "Scene2_InterviewRoom",
+        "start_node": "scene2_enter_room"
+      },
+      {
+        "scene_id": "scene3_police_outside",
+        "gameobject_name": "Scene3_Police",
+        "start_node": "routeA_nextday_arrive"
+      }
+    ]
+  },
+  "nodes": {
+    "start": {
+      "id": "start",
+      "type": "Start",
+      "next_node": "scene1_setup",
+      "event_params": [],
+      "editor_position_x": 100.0,
+      "editor_position_y": 300.0
+    },
+    "end_routeA": {
+      "id": "end_routeA",
+      "type": "End",
+      "event_name": "ShowEndScreen",
+      "event_params": [
+        "ending_scam_money"
+      ],
+      "editor_position_x": 7700.0,
+      "editor_position_y": 100.0
+    },
+    "routeB_narrator_tension": {
+      "id": "routeB_narrator_tension",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_routeB_tension",
+      "next_node": "routeB_dat_slam",
+      "event_params": [],
+      "editor_position_x": 5600.0,
+      "editor_position_y": 500.000031
+    },
+    "end_routeB": {
+      "id": "end_routeB",
+      "type": "End",
+      "event_name": "ShowEndScreen",
+      "event_params": [
+        "ending_kidnapped"
+      ],
+      "editor_position_x": 7550.4,
+      "editor_position_y": 500.000031
+    },
+    "routeA_ending": {
+      "id": "routeA_ending",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_routeA_warning",
+      "next_node": "end_routeA",
+      "event_params": [],
+      "media": {
+        "voice_clip": "",
+        "bgm_key": "bgm_sad_piano",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.6,
+        "bgm_fade_in": 2.0
+      },
+      "commands": [
+        {
+          "type": "ui_fade",
+          "target": "screen",
+          "params": {
+            "from": 0.0,
+            "to": 1.0,
+            "duration": 3.0,
+            "color": "black"
+          },
+          "wait": true
+        }
+      ],
+      "ui_tag": "notification",
+      "editor_position_x": 7550.4,
+      "editor_position_y": 100.0
+    },
+    "scene2_dat_ask_exp": {
+      "id": "scene2_dat_ask_exp",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_ask_experience",
+      "next_node": "scene2_hung_answer_exp",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_ask_experience",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 3400.0,
+      "editor_position_y": 300.0
+    },
+    "scene2_hung_answer_exp": {
+      "id": "scene2_hung_answer_exp",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_answer_experience",
+      "next_node": "scene2_dat_reassure",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_answer_experience",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 3550.4,
+      "editor_position_y": 300.0
+    },
+    "scene2_dat_reassure": {
+      "id": "scene2_dat_reassure",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_reassure",
+      "next_node": "scene2_narrator_mood",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_reassure",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 3700.0,
+      "editor_position_y": 300.0
+    },
+    "scene2_narrator_mood": {
+      "id": "scene2_narrator_mood",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_scene2_mood",
+      "next_node": "scene2_dat_intro",
+      "event_params": [],
+      "editor_position_x": 3850.4,
+      "editor_position_y": 300.0
+    },
+    "scene2_dat_intro": {
+      "id": "scene2_dat_intro",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_demand_money",
+      "next_node": "scene2_hung_surprised",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_demand_money",
+        "bgm_key": "",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.4,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 4000.0,
+      "editor_position_y": 300.0
+    },
+    "scene2_hung_surprised": {
+      "id": "scene2_hung_surprised",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_surprised",
+      "next_node": "scene2_dat_explain",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_surprised",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 4150.4,
+      "editor_position_y": 300.0
+    },
+    "scene2_dat_explain": {
+      "id": "scene2_dat_explain",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_explain_fee",
+      "next_node": "scene2_branch_main",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_explain_fee",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 4300.0,
+      "editor_position_y": 300.0
+    },
+    "routeA_hesitate": {
+      "id": "routeA_hesitate",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_hesitate_pay",
+      "next_node": "routeA_dat_push",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_hesitate_pay",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 4700.0,
+      "editor_position_y": 100.0
+    },
+    "routeA_dat_push": {
+      "id": "routeA_dat_push",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_push_agree",
+      "next_node": "routeA_agree",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_push_agree",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 4850.4,
+      "editor_position_y": 100.0
+    },
+    "routeA_agree": {
+      "id": "routeA_agree",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_agree_transfer",
+      "next_node": "routeA_dat_happy",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_agree_transfer",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 5000.0,
+      "editor_position_y": 100.0
+    },
+    "routeA_dat_happy": {
+      "id": "routeA_dat_happy",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_happy_transfer",
+      "next_node": "routeA_narrator_transfer",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_happy_transfer",
+        "bgm_key": "",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.4,
+        "bgm_fade_in": 1.0
+      },
+      "commands": [
+        {
+          "type": "anim_play",
+          "target": "OngDat",
+          "params": {
+            "clip": "GatDau"
+          },
+          "wait": false
+        }
+      ],
+      "editor_position_x": 5150.4,
+      "editor_position_y": 100.0
+    },
+    "routeA_narrator_transfer": {
+      "id": "routeA_narrator_transfer",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_routeA_transfer",
+      "next_node": "routeA_transfer_ui",
+      "event_params": [],
+      "editor_position_x": 5300.0,
+      "editor_position_y": 100.0
+    },
+    "routeA_hung_thank": {
+      "id": "routeA_hung_thank",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_thank_leave",
+      "next_node": "routeA_leave_scene",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_thank_leave",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 5750.4,
+      "editor_position_y": 100.0
+    },
+    "routeA_leave_scene": {
+      "id": "routeA_leave_scene",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_routeA_leave",
+      "next_node": "routeA_hung_hopeful",
+      "event_params": [],
+      "media": {
+        "voice_clip": "",
+        "bgm_key": "bgm_melancholy_walk",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.4,
+        "bgm_fade_in": 2.0
+      },
+      "commands": [
+        {
+          "type": "anim_trigger",
+          "target": "Player",
+          "params": {
+            "trigger": "StandUp"
+          },
+          "wait": true
+        },
+        {
+          "type": "ui_fade",
+          "target": "screen",
+          "params": {
+            "from": 0.0,
+            "to": 1.0,
+            "duration": 2.0,
+            "color": "black"
+          },
+          "wait": true
+        }
+      ],
+      "editor_position_x": 5900.0,
+      "editor_position_y": 100.0
+    },
+    "routeA_hung_hopeful": {
+      "id": "routeA_hung_hopeful",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_think_hopeful",
+      "next_node": "routeA_night_prepare",
+      "event_params": [],
+      "editor_position_x": 6050.4,
+      "editor_position_y": 100.0
+    },
+    "routeA_night_prepare": {
+      "id": "routeA_night_prepare",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_routeA_night",
+      "next_node": "routeA_nextday_transition",
+      "event_params": [],
+      "editor_position_x": 6200.0,
+      "editor_position_y": 100.0
+    },
+    "routeA_nextday_transition": {
+      "id": "routeA_nextday_transition",
+      "type": "Event",
+      "next_node": "routeA_nextday_arrive",
+      "event_name": "TransitionScene",
+      "event_params": [
+        "scene3_police_outside"
+      ],
+      "media": {
+        "voice_clip": "",
+        "bgm_key": "bgm_morning_hopeful",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.4,
+        "bgm_fade_in": 2.0
+      },
+      "commands": [
+        {
+          "type": "scene_transition",
+          "target": "scene3_police_outside",
+          "params": {},
+          "wait": true
+        },
+        {
+          "type": "ui_fade",
+          "target": "screen",
+          "params": {
+            "from": 1.0,
+            "to": 0.0,
+            "duration": 1.5
+          },
+          "wait": true
+        }
+      ],
+      "editor_position_x": 6354.4,
+      "editor_position_y": 100.0
+    },
+    "routeA_nextday_arrive": {
+      "id": "routeA_nextday_arrive",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_routeA_nextday",
+      "next_node": "routeA_police_scene",
+      "event_params": [],
+      "editor_position_x": 6500.0,
+      "editor_position_y": 100.0
+    },
+    "routeA_police_scene": {
+      "id": "routeA_police_scene",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_routeA_police",
+      "next_node": "routeA_hung_shock",
+      "event_params": [],
+      "media": {
+        "voice_clip": "",
+        "bgm_key": "bgm_tense_reveal",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.6,
+        "bgm_fade_in": 1.0
+      },
+      "commands": [
+        {
+          "type": "audio_sfx",
+          "target": "sfx_police_siren",
+          "params": {
+            "volume": 0.7
+          },
+          "wait": false
+        }
+      ],
+      "editor_position_x": 6650.4,
+      "editor_position_y": 100.0
+    },
+    "routeA_hung_shock": {
+      "id": "routeA_hung_shock",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_shock",
+      "next_node": "routeA_see_dat",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_shock",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 6800.0,
+      "editor_position_y": 100.0
+    },
+    "routeA_see_dat": {
+      "id": "routeA_see_dat",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_routeA_see_dat",
+      "next_node": "routeA_hung_realize",
+      "event_params": [],
+      "commands": [
+        {
+          "type": "cam_shake",
+          "target": "",
+          "params": {
+            "intensity": 0.1,
+            "duration": 0.3
+          },
+          "wait": false
+        }
+      ],
+      "editor_position_x": 6950.4,
+      "editor_position_y": 100.0
+    },
+    "routeA_hung_realize": {
+      "id": "routeA_hung_realize",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_realize",
+      "next_node": "routeA_crowd_talk",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_realize",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 7100.0,
+      "editor_position_y": 100.0
+    },
+    "routeA_crowd_talk": {
+      "id": "routeA_crowd_talk",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_routeA_crowd",
+      "next_node": "routeA_hung_despair",
+      "event_params": [],
+      "editor_position_x": 7250.4,
+      "editor_position_y": 100.0
+    },
+    "routeA_hung_despair": {
+      "id": "routeA_hung_despair",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_despair",
+      "next_node": "routeA_ending",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_despair",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 7400.0,
+      "editor_position_y": 100.0
+    },
+    "routeB_refuse1": {
+      "id": "routeB_refuse1",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_refuse1",
+      "next_node": "routeB_dat_annoyed",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_refuse1",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "commands": [
+        {
+          "type": "anim_play",
+          "target": "OngDat",
+          "params": {
+            "clip": "KhoanhTay"
+          },
+          "wait": false
+        }
+      ],
+      "editor_position_x": 4700.0,
+      "editor_position_y": 500.000031
+    },
+    "routeB_dat_annoyed": {
+      "id": "routeB_dat_annoyed",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_annoyed",
+      "next_node": "routeB_hung_polite",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_annoyed",
+        "bgm_key": "bgm_tension_rising",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.5,
+        "bgm_fade_in": 1.5
+      },
+      "editor_position_x": 4850.4,
+      "editor_position_y": 500.000031
+    },
+    "routeB_hung_polite": {
+      "id": "routeB_hung_polite",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_refuse_polite",
+      "next_node": "routeB_dat_pressure",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_refuse_polite",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 5000.0,
+      "editor_position_y": 500.000031
+    },
+    "routeB_dat_pressure": {
+      "id": "routeB_dat_pressure",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_pressure",
+      "next_node": "routeB_refuse2",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_pressure",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 5150.4,
+      "editor_position_y": 500.000031
+    },
+    "routeB_refuse2": {
+      "id": "routeB_refuse2",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_refuse2",
+      "next_node": "routeB_dat_change_tone",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_refuse2",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 5300.0,
+      "editor_position_y": 500.000031
+    },
+    "routeB_dat_change_tone": {
+      "id": "routeB_dat_change_tone",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_change_tone",
+      "next_node": "routeB_narrator_tension",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_change_tone",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "commands": [
+        {
+          "type": "anim_play",
+          "target": "OngDat",
+          "params": {
+            "clip": "StandUp"
+          },
+          "wait": false
+        }
+      ],
+      "editor_position_x": 5450.4,
+      "editor_position_y": 500.000031
+    },
+    "routeB_refuse3": {
+      "id": "routeB_refuse3",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_refuse3_leave",
+      "next_node": "scene3_standup",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_refuse3_leave",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 5900.0,
+      "editor_position_y": 500.000031
+    },
+    "scene3_standup": {
+      "id": "scene3_standup",
+      "type": "Event",
+      "next_node": "scene3_door_lock",
+      "event_name": "PlayerStandUp",
+      "event_params": [],
+      "commands": [
+        {
+          "type": "anim_trigger",
+          "target": "Player",
+          "params": {
+            "trigger": "StandUp"
+          },
+          "wait": true
+        },
+        {
+          "type": "anim_trigger",
+          "target": "Player",
+          "params": {
+            "trigger": "TurnAround"
+          },
+          "wait": true
+        }
+      ],
+      "editor_position_x": 6050.4,
+      "editor_position_y": 500.000031
+    },
+    "scene3_door_lock": {
+      "id": "scene3_door_lock",
+      "type": "Event",
+      "next_node": "scene3_narrator_lock",
+      "event_name": "DoorLock",
+      "event_params": [],
+      "commands": [
+        {
+          "type": "audio_sfx",
+          "target": "sfx_door_lock_click",
+          "params": {
+            "volume": 1.0
+          },
+          "wait": true
+        },
+        {
+          "type": "wait",
+          "target": "",
+          "params": {
+            "duration": 0.5
+          },
+          "wait": true
+        }
+      ],
+      "editor_position_x": 6200.0,
+      "editor_position_y": 500.000031
+    },
+    "scene3_narrator_lock": {
+      "id": "scene3_narrator_lock",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_door_locked",
+      "next_node": "scene3_hung_panic",
+      "event_params": [],
+      "editor_position_x": 6350.4,
+      "editor_position_y": 500.000031
+    },
+    "scene3_turn_back": {
+      "id": "scene3_turn_back",
+      "type": "Event",
+      "next_node": "scene3_dat_gun",
+      "event_name": "PlayerTurnBack",
+      "event_params": [],
+      "commands": [
+        {
+          "type": "anim_trigger",
+          "target": "Player",
+          "params": {
+            "trigger": "TurnAround"
+          },
+          "wait": true
+        }
+      ],
+      "editor_position_x": 6650.4,
+      "editor_position_y": 500.000031
+    },
+    "scene3_dat_threat": {
+      "id": "scene3_dat_threat",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_threat_final",
+      "next_node": "scene3_final_action",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_threat_final",
+        "bgm_key": "",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.7,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 6950.4,
+      "editor_position_y": 500.000031
+    },
+    "scene3_final_action": {
+      "id": "scene3_final_action",
+      "type": "Event",
+      "next_node": "scene3_blackout",
+      "event_name": "FinalConfrontation",
+      "event_params": [],
+      "commands": [
+        {
+          "type": "anim_play",
+          "target": "OngDat",
+          "params": {
+            "clip": "LaySung"
+          },
+          "wait": false
+        },
+        {
+          "type": "cam_shake",
+          "target": "",
+          "params": {
+            "intensity": 1.0,
+            "duration": 0.8,
+            "frequency": 30.0
+          },
+          "wait": false
+        },
+        {
+          "type": "vfx_screen",
+          "target": "screen_flash_red",
+          "params": {
+            "color": "red",
+            "intensity": 1.0,
+            "duration": 0.3
+          },
+          "wait": false
+        },
+        {
+          "type": "audio_sfx",
+          "target": "sfx_punch_impact",
+          "params": {
+            "volume": 1.0
+          },
+          "wait": false
+        },
+        {
+          "type": "wait",
+          "target": "",
+          "params": {
+            "duration": 0.5
+          },
+          "wait": true
+        }
+      ],
+      "editor_position_x": 7100.0,
+      "editor_position_y": 500.000031
+    },
+    "scene3_blackout": {
+      "id": "scene3_blackout",
+      "type": "Event",
+      "next_node": "scene3_blackout_narration",
+      "event_name": "BlackoutSounds",
+      "event_params": [],
+      "media": {
+        "voice_clip": "",
+        "bgm_key": "bgm_silence",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.0,
+        "bgm_fade_in": 0.5
+      },
+      "commands": [
+        {
+          "type": "audio_sfx",
+          "target": "sfx_body_fall",
+          "params": {
+            "volume": 0.8
+          },
+          "wait": false
+        },
+        {
+          "type": "wait",
+          "target": "",
+          "params": {
+            "duration": 1.0
+          },
+          "wait": true
+        },
+        {
+          "type": "audio_sfx",
+          "target": "sfx_chains_rattle",
+          "params": {
+            "volume": 0.6
+          },
+          "wait": false
+        },
+        {
+          "type": "wait",
+          "target": "",
+          "params": {
+            "duration": 0.8
+          },
+          "wait": true
+        },
+        {
+          "type": "audio_sfx",
+          "target": "sfx_heavy_door_slam",
+          "params": {
+            "volume": 0.9
+          },
+          "wait": false
+        },
+        {
+          "type": "wait",
+          "target": "",
+          "params": {
+            "duration": 1.5
+          },
+          "wait": true
+        }
+      ],
+      "editor_position_x": 7250.4,
+      "editor_position_y": 500.000031
+    },
+    "scene3_blackout_narration": {
+      "id": "scene3_blackout_narration",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_routeB_kidnapped",
+      "next_node": "end_routeB",
+      "event_params": [],
+      "ui_tag": "notification",
+      "editor_position_x": 7400.0,
+      "editor_position_y": 500.000031
+    },
+    "scene1_dat_reply": {
+      "id": "scene1_dat_reply",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_invite",
+      "next_node": "scene1_hung_confirm",
+      "event_params": [],
+      "commands": [
+        {
+          "type": "audio_sfx",
+          "target": "sfx_message_ting",
+          "params": {},
+          "wait": false
+        }
+      ],
+      "ui_tag": "phone",
+      "editor_position_x": 1546.4,
+      "editor_position_y": 300.0
+    },
+    "scene1_typing_sfx": {
+      "id": "scene1_typing_sfx",
+      "type": "Event",
+      "next_node": "scene1_dat_reply",
+      "event_name": "WaitForInput",
+      "event_params": [],
+      "commands": [
+        {
+          "type": "wait",
+          "target": "",
+          "params": {
+            "duration": 1.0
+          },
+          "wait": true
+        }
+      ],
+      "editor_position_x": 1298.4,
+      "editor_position_y": 300.0
+    },
+    "scene1_hung_confirm": {
+      "id": "scene1_hung_confirm",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_confirm_attend",
+      "next_node": "scene2_enter_room",
+      "event_params": [],
+      "ui_tag": "phone",
+      "editor_position_x": 1750.4,
+      "editor_position_y": 300.0
+    },
+    "scene2_enter_room": {
+      "id": "scene2_enter_room",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_scene2_enter",
+      "next_node": "scene2_transition",
+      "event_params": [],
+      "commands": [
+        {
+          "type": "ui_fade",
+          "target": "screen",
+          "params": {
+            "from": 0.0,
+            "to": 1.0,
+            "duration": 1.0
+          },
+          "wait": false
+        }
+      ],
+      "editor_position_x": 2200.0,
+      "editor_position_y": 300.0
+    },
+    "scene2_transition": {
+      "id": "scene2_transition",
+      "type": "Event",
+      "next_node": "scene2_dat_greet",
+      "event_name": "TransitionScene",
+      "event_params": [
+        "scene2_interview_room"
+      ],
+      "media": {
+        "voice_clip": "",
+        "bgm_key": "bgm_tense_ambient",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.4,
+        "bgm_fade_in": 3.0
+      },
+      "commands": [
+        {
+          "type": "scene_transition",
+          "target": "scene2_interview_room",
+          "params": {},
+          "wait": true
+        },
+        {
+          "type": "wait",
+          "target": "",
+          "params": {
+            "duration": 1.5
+          },
+          "wait": false
+        },
+        {
+          "type": "ui_hide_image ",
+          "target": "sence",
+          "params": {},
+          "wait": false
+        },
+        {
+          "type": "ui_fade",
+          "target": "screen",
+          "params": {
+            "from": 1.0,
+            "to": 0.0,
+            "duration": 1.0
+          },
+          "wait": false
+        }
+      ],
+      "editor_position_x": 2414.4,
+      "editor_position_y": 300.0
+    },
+    "scene2_dat_greet": {
+      "id": "scene2_dat_greet",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_greet_warm",
+      "next_node": "scene2_hung_greet",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_greet_warm",
+        "bgm_key": "",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.4,
+        "bgm_fade_in": 1.0
+      },
+      "commands": [
+        {
+          "type": "anim_play",
+          "target": "OngDat",
+          "params": {
+            "clip": "SitDown"
+          },
+          "wait": false
+        }
+      ],
+      "editor_position_x": 2595.2,
+      "editor_position_y": 300.0
+    },
+    "scene2_dat_sympathize": {
+      "id": "scene2_dat_sympathize",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_act_sympathize",
+      "next_node": "scene2_dat_ask_exp",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_act_sympathize",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 3250.4,
+      "editor_position_y": 300.0
+    },
+    "scene2_hung_introduce": {
+      "id": "scene2_hung_introduce",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_introduce",
+      "next_node": "scene2_dat_sympathize",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_introduce",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 3100.0,
+      "editor_position_y": 300.0
+    },
+    "scene2_dat_ask_name": {
+      "id": "scene2_dat_ask_name",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_ask_name",
+      "next_node": "scene2_hung_introduce",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_ask_name",
+        "bgm_key": "",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 2950.4,
+      "editor_position_y": 300.0
+    },
+    "scene2_hung_greet": {
+      "id": "scene2_hung_greet",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_greet_reply",
+      "next_node": "scene2_dat_ask_name",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_greet_reply",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 2800.0,
+      "editor_position_y": 300.0
+    },
+    "routeA_dat_confirm": {
+      "id": "routeA_dat_confirm",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_confirm_done",
+      "next_node": "routeA_hung_thank",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_confirm_done",
+        "bgm_key": "",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.4,
+        "bgm_fade_in": 1.0
+      },
+      "commands": [
+        {
+          "type": "audio_sfx",
+          "target": "sfx_transfer_success",
+          "params": {},
+          "wait": true
+        }
+      ],
+      "editor_position_x": 5600.0,
+      "editor_position_y": 100.0
+    },
+    "routeA_transfer_ui": {
+      "id": "routeA_transfer_ui",
+      "type": "Event",
+      "next_node": "routeA_dat_confirm",
+      "event_name": "ShowPhoneTransfer",
+      "event_params": [
+        "5000000"
+      ],
+      "commands": [
+        {
+          "type": "wait",
+          "target": "",
+          "params": {
+            "duration": 2.0
+          },
+          "wait": true
+        }
+      ],
+      "editor_position_x": 5450.4,
+      "editor_position_y": 100.0
+    },
+    "scene3_dat_gun": {
+      "id": "scene3_dat_gun",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_pull_gun",
+      "next_node": "scene3_dat_threat",
+      "event_params": [],
+      "media": {
+        "voice_clip": "",
+        "bgm_key": "bgm_danger_climax",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.7,
+        "bgm_fade_in": 0.5
+      },
+      "commands": [
+        {
+          "type": "anim_play",
+          "target": "OngDat",
+          "params": {
+            "clip": "LaySung"
+          },
+          "wait": true
+        },
+        {
+          "type": "audio_sfx",
+          "target": "sfx_gun_cock",
+          "params": {
+            "volume": 0.9
+          },
+          "wait": false
+        },
+        {
+          "type": "cam_shake",
+          "target": "",
+          "params": {
+            "intensity": 0.15,
+            "duration": 0.2
+          },
+          "wait": false
+        }
+      ],
+      "editor_position_x": 6800.0,
+      "editor_position_y": 500.000031
+    },
+    "scene3_hung_panic": {
+      "id": "scene3_hung_panic",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_panic",
+      "next_node": "scene3_turn_back",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_panic",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 6500.0,
+      "editor_position_y": 500.000031
+    },
+    "routeB_dat_slam": {
+      "id": "routeB_dat_slam",
+      "type": "Dialogue",
+      "character_id": "OngDat",
+      "text_key": "dat_angry_slam",
+      "next_node": "routeB_refuse3",
+      "event_params": [],
+      "media": {
+        "voice_clip": "dat_angry_slam",
+        "bgm_key": "",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.5,
+        "bgm_fade_in": 1.0
+      },
+      "commands": [
+        {
+          "type": "anim_play",
+          "target": "OngDat",
+          "params": {
+            "clip": "StandUp"
+          },
+          "wait": true
+        },
+        {
+          "type": "audio_sfx",
+          "target": "sfx_table_slam",
+          "params": {
+            "volume": 1.0
+          },
+          "wait": true
+        },
+        {
+          "type": "cam_shake",
+          "target": "",
+          "params": {
+            "intensity": 0.3,
+            "duration": 0.4
+          },
+          "wait": false
+        }
+      ],
+      "editor_position_x": 5750.4,
+      "editor_position_y": 500.000031
+    },
+    "scene2_branch_main": {
+      "id": "scene2_branch_main",
+      "type": "Branch",
+      "text_key": "branch_pay_or_not",
+      "choices": [
+        {
+          "text_key": "Agree to transfer money",
+          "next_node": "routeA_hesitate"
+        },
+        {
+          "text_key": "Reject money transfer",
+          "next_node": "routeB_refuse1"
+        }
+      ],
+      "event_params": [],
+      "editor_position_x": 4450.4,
+      "editor_position_y": 300.0
+    },
+    "scene1_setup": {
+      "id": "scene1_setup",
+      "type": "Event",
+      "next_node": "scene1_scrolling",
+      "event_name": "SetupScene",
+      "event_params": [
+        "scene1_phone"
+      ],
+      "media": {
+        "voice_clip": "",
+        "bgm_key": "bgm_ambient_night",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.3,
+        "bgm_fade_in": 2.0
+      },
+      "commands": [
+        {
+          "type": "scene_setup",
+          "target": "scene1_phone",
+          "params": {},
+          "wait": true
+        },
+        {
+          "type": "ui_fade",
+          "target": "screen",
+          "params": {
+            "from": 1.0,
+            "to": 0.0,
+            "duration": 1.5
+          },
+          "wait": true
+        }
+      ],
+      "editor_position_x": 400.0,
+      "editor_position_y": 300.0
+    },
+    "scene1_scrolling": {
+      "id": "scene1_scrolling",
+      "type": "Dialogue",
+      "character_id": "Narrator",
+      "text_key": "narrator_scene1_intro",
+      "next_node": "scene1_hung_think",
+      "event_params": [],
+      "commands": [
+        {
+          "type": "audio_sfx",
+          "target": "sfx_phone_scroll",
+          "params": {
+            "volume": 0.5
+          },
+          "wait": false
+        }
+      ],
+      "editor_position_x": 699.2,
+      "editor_position_y": 300.0
+    },
+    "scene1_hung_think": {
+      "id": "scene1_hung_think",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_think_aloud",
+      "next_node": "scene1_hung_msg",
+      "event_params": [],
+      "media": {
+        "voice_clip": "hung_think_aloud",
+        "voice_volume": 1.0,
+        "bgm_volume": 0.8,
+        "bgm_fade_in": 1.0
+      },
+      "editor_position_x": 894.4,
+      "editor_position_y": 297.6
+    },
+    "scene1_hung_msg": {
+      "id": "scene1_hung_msg",
+      "type": "Dialogue",
+      "character_id": "Zelly",
+      "text_key": "hung_apply",
+      "next_node": "scene1_typing_sfx",
+      "event_params": [],
+      "ui_tag": "phone",
+      "editor_position_x": 1075.2,
+      "editor_position_y": 300.0
+    }
+  }
+}

@@ -1,0 +1,1 @@
+nên chuyển lại thành voice nên là cho từng story riêng

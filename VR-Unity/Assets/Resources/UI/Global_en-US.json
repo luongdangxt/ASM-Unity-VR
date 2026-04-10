@@ -1,0 +1,26 @@
+{
+  "language_code": "en-US",
+  "entries": {
+    "ui_typing": "Typing...",
+    "ui_ready_analyze": "Ready to analyze...",
+    "ui_mode_direct": "Direct",
+    "ui_mode_webscam": "Web Scam",
+    "ui_mode_calls": "Calls",
+    "ui_mode_select_scenario": "Select Scenario",
+    "ui_analyzing_web": "Analyzing web scam",
+    "ui_warning": "<color=#FF4444>WARNING:</color> ",
+    "ui_safe": "<color=#4ADE80>SAFE:</color> ",
+    "ui_analyzing": "Analyzing...",
+    "ui_scenario_list_title": "<color=#00D4FF>-- SCENARIO LIST --</color>\n",
+    "ui_scenario_list_guide": "\n<size=70%><color=#AAAAAA>(Hold 1 finger: Scroll | Fist: Select)</color></size>",
+    "ui_error_no_manager": "Error: ScamScenarioManager not found!",
+    "ui_no_scenario": "No scenario",
+    "ui_mode_scam_sim": "Scam Simulation",
+    "ui_running_scenario": "Running scenario:",
+    "Sự cố chuyển nhận tiền (Bank)": "Bank Transfer Issue",
+    "Mạo danh công an/cơ quan nước": "Running Scenario:",
+    "Lừa đảo trúng thưởng giải lớn": "Bank Transfer Issue",
+    "Tuyển dụng việc nhẹ lương cao": "High Salary Job Scam",
+    "Kiếm Việc Làm": "Finding a Job"
+  }
+}

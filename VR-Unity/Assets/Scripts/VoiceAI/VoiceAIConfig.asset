@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61e0a20b61db61d4780bed389c7c1436, type: 3}
+  m_Name: VoiceAIConfig
+  m_EditorClassIdentifier: 
+  sampleRate: 16000
+  recordingLengthSec: 60
+  chunkDurationMs: 100
+  vadSpeechThreshold: 0.5
+  minSilenceDurationMs: 500
+  minSpeechStartDurationMs: 250
+  preSpeechBufferDurationMs: 500
+  verificationThreshold: 0.65
+  confidenceMargin: 0.08
+  minSpeechDurationSec: 1
+  enrollmentDurationSec: 10
+  vadModelName: VoiceModels/silero_vad.onnx
+  sentisBackendType: 512
+  logDebugInfo: 1
+  saveAudioSegments: 1
